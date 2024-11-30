@@ -4,4 +4,4 @@
 | feat/main2 | main  | 2024/11/02 | DBをpostgreSQLに変更<br>設定ファイル修正(logging, 言語)<br>フォーマッターの導入 |
 | feat/add_sample_app_project | feat/main2  | 2024/11/03 | プロジェクト:sample_appを追加(`python manage.py startapp sample_app`実行だけ) |
 | feat/add_sample_app_project2 | feat/add_sample_app_project  | 2024/11/03 | sample_app用に設定追加 |
-| feat/url_samples | feat/add_sample_app_project2  | 2024/11/03 | url変数のサンプルコード |
+| feat/add_diary_sample | feat/add_sample_app_project2  | 2024/11/30 | diaryのモデル追加したサンプルコード |
